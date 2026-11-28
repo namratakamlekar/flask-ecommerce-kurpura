@@ -1,4 +1,4 @@
-# Śivārpaṇa Karpura (Flask)
+# Sivarpana Karpura (Flask)
 
 Two separate websites that share one database.
 
