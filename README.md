@@ -47,4 +47,4 @@ Phase 2 — Backend and Database 🔜 Next
 
 Author
 
-Namrata Kamlekar — GitHub · LinkedIn
+Namrata Kamlekar — [GitHub](https://github.com/namratakamlekar) · [LinkedIn](https://linkedin.com/in/namrata-kamlekar)
